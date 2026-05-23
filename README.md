@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Surpalsinh 
 
-<!--
-**surpalsinh22/surpalsinh22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MERN Stack Developer from Ahmedabad, India.
 
-Here are some ideas to get you started:
+I build responsive full stack web applications using React.js, Node.js, Express.js, and MongoDB.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+- HTML
+- CSS
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- Git & GitHub
+
+## Featured Projects
+
+### MERN Job Portal
+Full stack job portal with authentication, protected routes, and role-based access.
+
+### SkillEducation
+Educational platform UI built using React and CSS.
+
+### Product CRUD App
+CRUD application using Node.js, Express, MongoDB, and EJS.
+
+## Contact
+
+- Email: surpalsinhramlavat@gmail.com
+- Location: Ahmedabad, India
